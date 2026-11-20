@@ -1,0 +1,130 @@
+/* General Section: styling here is required for all webpages */
+:root{
+        --colorBackground:#0f0f05;
+        --colorPrimary:#aa850a;
+        --colorSecondary:#40423c}
+
+html{
+        background-color:var(--colorBackground);
+        font-family:'Lucida Sans', 'Lucida Sans Regular', sans-serif;
+        font-size:16px;
+        height:100%;
+        width:100%}
+
+body{   
+        min-height:100%;
+        font-size:5vmin;
+        margin:0px;
+        padding:0px;
+        }
+
+a{
+        text-underline-offset:1vh;
+        text-decoration-style:dashed;
+        text-decoration-color: var(--colorPrimary);
+        color:inherit}
+
+.banner{
+            background-color:var(--colorPrimary);
+            height:15vh;
+            width:100%;
+            margin:0px}
+
+.collumLeft{
+                float:left;
+                background-color:var(--colorSecondary);
+                height:100vh;
+                width:10vw;
+                margin:0px}
+
+.collumRight{
+                float:right;
+                background-color:var(--colorSecondary);
+                height:100dvh;
+                width:10vw;
+                margin:0px}
+
+.clearFloats{clear:both}
+
+.clearFloatsRight{clear:right}        
+
+.websiteLogoButton{
+                        float:left;
+                        background-color:var(--colorSecondary);
+                        height:10vh;
+                        line-height:9vh;
+                        width:20%;
+                        border:0.5vmin solid var(--colorBackground);
+                        margin-top:2.5vh;
+                        margin-left:2.5%;
+                        font-size:5vmin;
+                        text-align:center;
+                        }
+
+
+.bannerButton{
+                float:right;
+                background-color:var(--colorSecondary);
+                height:10vh;
+                width:15%;
+                border:0.5vmin solid var(--colorBackground);
+                line-height:9vh;
+                margin-top:2.5vh;
+                margin-bottom:0px;
+                margin-left:0.5%;
+                font-size:5vmin;
+                text-align:center;
+                }
+
+
+
+/* Home Section: styling here is only required in the home page (index.html) */
+
+#heroSection{
+                float:left;
+                background-color:var(--colorSecondary);
+                height:60vh;
+                width: 60vh;
+                margin-top:5vh;
+                margin-left: 10vh;
+                border:0.5vmin solid var(--colorPrimary);
+                }
+
+#heroImage{
+                width:100%;
+                height:100%
+}
+
+#heroDescriptor{
+                    float:left;
+                    font-size:3vmin;
+                    background-color:var(--colorSecondary);
+                    height:20vh;
+                    width: 70vh;
+                    margin: 5vh;
+                    padding-left:2vmin;
+                    border:0.5vmin solid var(--colorPrimary);}
+
+.homePageButtons{
+                    float:right;
+                    background-color:var(--colorSecondary);
+                    text-align:center;
+                    line-height:9vh;
+                    height:10vh;
+                    width: 50vh;
+                    margin: 5vh;
+                    margin-left:0px;
+                    border:0.5vmin solid var(--colorPrimary);
+                    text-decoration:none;
+                    
+                    }
+
+.mainContent{       float:left;
+                
+                height:auto;
+                width:auto}
+
+.buttonsContent{       float:right;
+                
+                height:auto;
+                width:auto}
