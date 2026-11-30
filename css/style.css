@@ -18,11 +18,20 @@ body{
         padding:0px;
         }
 
+h1{
+        text-align:center; font-size: 32px; font-family:'Lucida Sans', 'Lucida Sans Regular', sans-serif ;
+}
+
+
 a{
         text-underline-offset:1vh;
         text-decoration-style:dashed;
         text-decoration-color: var(--colorPrimary);
         color:inherit}
+
+td{
+        text-align:center;
+}
 
 .banner{
             background-color:var(--colorPrimary);
@@ -128,3 +137,67 @@ a{
                 
                 height:auto;
                 width:auto}
+
+/* Info Section: styling here is only required in the info page (site_info.html) */
+
+#timelineSection{
+                padding-left:2%;
+                float:left;
+                background-color:var(--colorSecondary);
+                width: 70%;
+                margin-top:5%;
+                margin-left: 5%;
+                border:0.5vmin solid var(--colorPrimary);
+                padding-bottom:2%
+                }
+.timeline{      
+                float:left;
+                font-size:16px;
+                text-align:center;
+                border-collapse:collapse;
+                border:solid 2px; 
+                border-color: var(--colorBackground)
+}
+
+.timelineDivider{
+                padding:16px;
+                font-size:16px;
+                border:solid 2px;       
+                border-color: var(--colorBackground)
+}
+
+#timelineDescriptor{
+                float:left;
+                font-size:32px;
+                padding:2%;
+                width:30%;
+}
+
+.bonusDescriptorBox{
+                        float:left;
+                        width:35%;
+                        height:fit-content;
+                        background-color:var(--colorSecondary);
+                        margin-top:5%;
+                        margin-left: 5%;
+                        border:0.5vmin solid var(--colorPrimary);
+                        padding:2%;
+                        padding-top:1%;
+                        font-size:16px
+
+}
+
+#websiteInfoLogo{
+                        float:right;
+                        width:40vh;
+                        height:40vh;
+                        background-color:var(--colorSecondary);
+                        margin-top:2.5%;
+                        margin-right: 5%;
+                        border:0.5vmin solid var(--colorPrimary);
+}
+
+#websiteLogo{
+                width:100%;
+                height:100%
+}
