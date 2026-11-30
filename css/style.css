@@ -5,7 +5,7 @@
         --colorSecondary:#40423c}
 
 html{
-        background-color:var(--colorBackground);
+        background-color:var(--colorSecondary);
         font-family:'Lucida Sans', 'Lucida Sans Regular', sans-serif;
         font-size:16px;
         height:100%;
@@ -32,7 +32,14 @@ a{
 td{
         text-align:center;
 }
-
+.mainBody{      
+                background-color:var(--colorBackground);
+                float:left;
+                margin-left:10%;
+                margin-right:10%;
+                width:80%;
+                height:100%
+}
 .banner{
             background-color:var(--colorPrimary);
             height:15vh;
@@ -94,8 +101,8 @@ td{
                 background-color:var(--colorSecondary);
                 height:60vh;
                 width: 60vh;
-                margin-top:5vh;
-                margin-left: 10vh;
+                margin:10%;
+                margin-bottom:2.5%;
                 border:0.5vmin solid var(--colorPrimary);
                 }
 
@@ -109,8 +116,9 @@ td{
                     font-size:3vmin;
                     background-color:var(--colorSecondary);
                     height:20vh;
-                    width: 70vh;
-                    margin: 5vh;
+                    width: 60vh;
+                    margin:10%;
+                    margin-top:2.5%;
                     padding-left:2vmin;
                     border:0.5vmin solid var(--colorPrimary);}
 
@@ -144,8 +152,9 @@ td{
                 padding-left:2%;
                 float:left;
                 background-color:var(--colorSecondary);
-                width: 70%;
+                width: 87.5%;
                 margin-top:5%;
+                margin-bottom:2.5%;
                 margin-left: 5%;
                 border:0.5vmin solid var(--colorPrimary);
                 padding-bottom:2%
@@ -178,7 +187,8 @@ td{
                         width:35%;
                         height:fit-content;
                         background-color:var(--colorSecondary);
-                        margin-top:5%;
+                        margin-top:2.5%;
+                        margin-bottom:2.5%;
                         margin-left: 5%;
                         border:0.5vmin solid var(--colorPrimary);
                         padding:2%;
