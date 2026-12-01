@@ -35,6 +35,12 @@ a{
 td{
         text-align:center;
 }
+
+label{
+        font-size:16px
+
+}
+
 .mainBody{      
                 background-color:var(--colorBackground);
                 float:left;
@@ -65,7 +71,9 @@ td{
 
 .clearFloats{clear:both}
 
-.clearFloatsRight{clear:right}        
+.clearFloatsRight{clear:right}      
+
+.clearFloatsLeft{clear:left}
 
 .websiteLogoButton{
                         float:left;
@@ -90,7 +98,8 @@ td{
                 line-height:9vh;
                 margin-top:2.5vh;
                 margin-bottom:0px;
-                margin-left:0.5%;
+                margin-left:0%;
+                margin-right:1%;      
                 font-size:5vmin;
                 text-align:center;
                 }
@@ -246,4 +255,110 @@ td{
 .newsGraphics{
                 width:10vh;
                 height:10vh
+}
+
+/* Forum Section: styling here is only required in the posting page (chat_forum.html) */
+#forumHeaderBox{
+                float:left;
+                height:100%;
+                width:35vw;
+                background-color:var(--colorSecondary);
+                margin-top:2.5%;
+                margin-bottom:2.5%;
+                margin-left: 2.5%;
+                border:0.5vmin solid var(--colorPrimary);
+                padding-top:1%;
+                padding-left:1%;
+                font-size:16px
+}
+
+#forumPostButton{
+                float:right;
+                height:20vh;
+                width:35vw;
+                background-color:var(--colorSecondary);
+                margin-top:2.5%;
+                margin-bottom:2.5%;
+                margin-right: 2.5%;
+                border:0.5vmin solid var(--colorPrimary);
+                padding-top:1%;
+                padding-left:1%;
+                text-align:center;
+                font-size:72px
+}
+
+.forumUserPost{
+                float:left;
+                width:92.5%;
+                height:100%;
+                background-color:var(--colorSecondary);
+                margin-top:2.5%;
+                margin-bottom:2.5%;
+                margin-left: 2.5%;
+                border:0.5vmin solid var(--colorPrimary);
+                padding-top:1%;
+                padding-left:1%;
+                font-size:16px
+}
+
+.postTitle{
+                font-size:24px
+}
+
+/* Post Section: styling here is only required in the posting page (chat_post.html) */
+#postHeaderBox{
+                float:left;
+                width:40vw;
+                height:100%;
+                background-color:var(--colorSecondary);
+                margin-top:2.5%;
+                margin-bottom:2.5%;
+                margin-left: 2.5%;
+                border:0.5vmin solid var(--colorPrimary);
+                padding-top:1%;
+                padding-left:1%;
+                font-size:16px
+
+}
+
+#postRuleBox{
+                float:left;
+                width:40vw;
+                height:100%;
+                background-color:var(--colorSecondary);
+                margin-top:2.5%;
+                margin-bottom:2.5%;
+                margin-left: 2.5%;
+                border:0.5vmin solid var(--colorPrimary);
+                padding-top:1%;
+                padding-left:1%;
+                font-size:24px
+}
+
+#postFormBox{
+                float:right;
+                width:30vw;
+                height:auto;
+                background-color:var(--colorSecondary);
+                margin-top:2.5%;
+                margin-bottom:2.5%;
+                margin-right: 2.5%;
+                border:0.5vmin solid var(--colorPrimary);
+                padding:1%;
+                overflow-x: auto;
+}
+
+#formInputTitle{
+                        border:0.5vmin solid var(--colorBackground);
+                        background-color: var(--colorPrimary);
+                        width:auto;
+                        height:auto
+}
+
+#formInputContent{
+                        border:0.5vmin solid var(--colorBackground);
+                        background-color: var(--colorPrimary);
+                        width: 20vw;
+                        height: 40vh;
+                        overflow-y:scroll;
 }

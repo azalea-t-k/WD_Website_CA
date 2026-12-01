@@ -29,5 +29,60 @@
                 <a href="../index.html">Home</a>
             </div>
         </div>
+        <!--Main Content of the page -->
+        <div class="mainBody">
+            <div id="postFormBox">
+                
+                <!--Form for submitting a post-->
+                <form>
+                    <label>Title:</label>
+                    <input type="text" id="formInputTitle">
+                    <br>
+                    <label>Tags:</label>
+                    <br>
+
+                        <input type="checkbox">
+                        <label>Opinion Piece</label>
+                    <br>
+                        <input type="checkbox">
+                        <label>Question</label>
+                    <br>
+                        <input type="checkbox">
+                        <label>Conversation</label>
+                    <br>
+                    <br>
+                    <textarea id="formInputContent">
+                    </textarea>
+                    <br>
+                    <label>Keywords:</label>
+                    <input type="text" id="formInputTitle">
+                    <br>
+                    <input type="submit">
+                    <!--To have this form submit to the forum page, it would require javascript to save the output and then use that to create a post.-->
+                </form>
+            </div>
+            <div id="postHeaderBox">
+                <h1>Post to the Chat Forum!</h1>
+                <p>This is where you can crat posts to the chat forum! Please read the guidelines below and keep them in mind when creating a post. To create your post, please fill out the form on the right.</p>
+            </div>
+            <div class="clearFloatsLeft"></div>
+
+            <!--Rules for posting on the forum-->
+            <div id="postRuleBox">
+                <h1>Forum Rules:</h1>
+                <ol>
+                    <li>Do not harrass other users such as.</li>
+                    <li>Do not post offensive content, such as:
+                        <ul>
+                            <li>Sexual Content</li>
+                            <li>Political Content</li>
+                            <li>Spam or Misleading Content</li>
+                            <li>Otherwise divisive content</li>
+                        </ul>
+                    </li>
+                    <li>Do not attempt to break/hack the site.</li>
+                </ol>
+            </div>
+        </div>
     </body>
 </html>
