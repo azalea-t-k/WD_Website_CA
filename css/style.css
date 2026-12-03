@@ -50,24 +50,18 @@ label{
                 height:100%
 }
 .banner{
-            background-color:var(--colorPrimary);
-            height:15vh;
-            width:100%;
-            margin:0px}
-
-.collumLeft{
-                float:left;
-                background-color:var(--colorSecondary);
-                height:100vh;
-                width:10vw;
+                background-color:var(--colorPrimary);
+                height:15vh;
+                width:100%;
                 margin:0px}
 
-.collumRight{
-                float:right;
-                background-color:var(--colorSecondary);
-                height:100dvh;
-                width:10vw;
+.footer{
+                background-color:var(--colorPrimary);
+                height:30vh;
+                width:100%;
                 margin:0px}
+
+
 
 .clearFloats{clear:both}
 
@@ -103,6 +97,37 @@ label{
                 font-size:5vmin;
                 text-align:center;
                 }
+
+.footerTopButton{
+                float:left;
+                background-color:var(--colorSecondary);
+                height:10vh;
+                width:30%;
+                border:0.5vmin solid var(--colorBackground);
+                line-height:9vh;
+                margin-top:2.5vh;
+                margin-bottom:0px;
+                margin-left:1%;
+                margin-right:0%;      
+                font-size:5vmin;
+                text-align:center;
+}
+.footerSitemap{
+                float:right;
+                background-color:var(--colorSecondary);
+                height:fit-content;
+                width:50%;
+                border:0.5vmin solid var(--colorBackground);
+                line-height:5vh;
+                margin-top:2.5vh;
+                margin-bottom:0px;
+                padding-left:2%;
+                margin-right:1%;      
+                font-size:3vmin;
+                text-align:left;
+}
+
+
 
 
 
@@ -145,7 +170,6 @@ label{
                     margin-left:0px;
                     border:0.5vmin solid var(--colorPrimary);
                     text-decoration:none;
-                    
                     }
 
 .mainContent{       float:left;
@@ -362,3 +386,19 @@ label{
                         height: 40vh;
                         overflow-y:scroll;
 }
+/*Archived content: No longer in use but kept for posterity/context etc.*/
+/*
+.collumLeft{
+                float:left;
+                background-color:var(--colorSecondary);
+                height:100vh;
+                width:10vw;
+                margin:0px}
+
+.collumRight{
+                float:right;
+                background-color:var(--colorSecondary);
+                height:100dvh;
+                width:10vw;
+                margin:0px}
+*/
