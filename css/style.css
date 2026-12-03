@@ -280,6 +280,10 @@ label{
                 width:10vh;
                 height:10vh
 }
+.newsGraphicImage{
+                width:100%;
+                height:100%
+}
 
 /* Forum Section: styling here is only required in the posting page (chat_forum.html) */
 #forumHeaderBox{
@@ -372,7 +376,7 @@ label{
                 overflow-x: auto;
 }
 
-#formInputTitle{
+.formInputText{
                         border:0.5vmin solid var(--colorBackground);
                         background-color: var(--colorPrimary);
                         width:auto;
